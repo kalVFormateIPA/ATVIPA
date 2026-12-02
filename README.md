@@ -26,7 +26,7 @@ AppleTV3,2, iOS 8.4.4 and DS4. These exact builds were tested, not full playthro
 | Minecraft PE | 0.14.2 |
 | Asphalt 8: Airborne | 1.1.0 |
 | Hill Climb Racing | 1.16.0 |
-| Five Nights at Freddy's 4 | IPA «1.2» |
+| Five Nights at Freddy's 4 | 1.2 |
 | Bear Haven | 1.07 |
 | CSR Classics | 1.1.2 |
 | Gangstar Vegas | 1.2.3 / 1.4.1 |
