@@ -22,7 +22,7 @@ AppleTV3,2, iOS 8.4.4 and DS4. These exact builds were tested, not full playthro
 | Shadow Guardian HD | 1.0.1 |
 | Shadow Fight 2 | 1.0.0 |
 | Vector | 1.0.3 |
-| Angry Birds Go! | **AngrybirdsGo v1.8.4 HS** |
+| Angry Birds Go! | 1.8.4 HS |
 | Minecraft PE | 0.14.2 |
 | Asphalt 8: Airborne | 1.1.0 |
 | Hill Climb Racing | 1.16.0 |
@@ -34,7 +34,7 @@ AppleTV3,2, iOS 8.4.4 and DS4. These exact builds were tested, not full playthro
 | Six-Guns | 2.1.0 |
 | The Dark Knight Rises | 1.0.2 |
 | Trials Frontier | 1.1.0 |
-| Swamp Attack | **Swamp Attack V 3.0.1 HS** |
+| Swamp Attack |  3.0.1 HS |
 | Everlasting Summer | 1.4.1 |
 | Subway Surfers | 1.0.1 |
 | Ski Safari | 1.0 |
